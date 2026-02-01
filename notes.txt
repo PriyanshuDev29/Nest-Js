@@ -1,0 +1,5 @@
+-- main.ts --> Entry point for our application.
+-- nest g controller user ---> g to Generate. This command is used to create new controller.
+-- @ --> Special functions. These are called Decorators.
+eg -> @Controller makes the function act like a controller that will handle the incoming HTTP requests.
+-- Use npm run start:dev to see the changes in realtime.
